@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96FF7233-DFB6-438F-B384-A017683B252F}|Ejer_03\\Ejer_03.csproj|c:\\users\\upn\\desktop\\sem_15\\dagnino\\ejer_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96FF7233-DFB6-438F-B384-A017683B252F}|Ejer_03\\Ejer_03.csproj|solutionrelative:ejer_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDC867A3-8CC2-4FC4-B15D-A385805C21C3}|Ejer_01\\Ejer_01.csproj|c:\\users\\upn\\desktop\\sem_15\\dagnino\\ejer_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDC867A3-8CC2-4FC4-B15D-A385805C21C3}|Ejer_01\\Ejer_01.csproj|solutionrelative:ejer_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA06392B-76B5-4441-BDBC-4B88812DD583}|Ejer_02\\Ejer_02.csproj|c:\\users\\upn\\desktop\\sem_15\\dagnino\\ejer_02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA06392B-76B5-4441-BDBC-4B88812DD583}|Ejer_02\\Ejer_02.csproj|solutionrelative:ejer_02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_03\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer_03\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_03\\Program.cs",
+              "RelativeToolTip": "Ejer_03\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwC4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:17:53.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_02\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer_02\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_02\\Program.cs",
+              "RelativeToolTip": "Ejer_02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:47:59.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_01\\Program.cs",
+              "RelativeDocumentMoniker": "Ejer_01\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Sem_15\\Dagnino\\Ejer_01\\Program.cs",
+              "RelativeToolTip": "Ejer_01\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwBIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:51:47.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
